@@ -8,7 +8,7 @@
 
 ### Hero
 
-`GameState.DebugPrintPower() - FULL_ENTITY - Creating`로 먼저 읽은 것이 상대방. player=1
+`GameState.DebugPrintPower() - FULL_ENTITY - Creating`로 먼저 읽은 것이 상대방. player=1 +
 나중에 읽은 것이 본인, player=2
 
 :====
