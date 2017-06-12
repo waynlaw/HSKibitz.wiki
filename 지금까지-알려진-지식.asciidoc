@@ -1,8 +1,8 @@
-## 하스스톤 로그 Path
+## 하스스톤 게임 로그 Path
 
 * /Applications/Hearthstone/Logs/Power.LOG
 
-
+⚠️ 대전이 실행될 때마다 신규로 생성됨!
 
 ## 로그 정보
 
