@@ -1,0 +1,25 @@
+## 하스스톤 로그 Path
+
+* /Applications/Hearthstone/Logs/Power.LOG
+
+
+
+## 로그 정보
+
+### Hero
+
+`GameState.DebugPrintPower() - FULL_ENTITY - Creating`로 먼저 읽은 것이 상대방. player=1
+나중에 읽은 것이 본인, player=2
+
+:====
+ID : NAME : CLASS
+HERO_01 : Garrosh Hellscream : Warrior
+HERO_02 : Thrall : Shaman
+HERO_03 : Valeera Sanguinar : Rogue
+HERO_04 : Uther Lightbringer : Paladin
+HERO_05 : Rexxar : Hunter
+HERO_06 : Malfurion Stormrage : Druid
+HERO_07 : Gul'dan : Warlock
+HERO_08 : Jaina Proudmoore : Mage
+HERO_09 : Anduin Wrynn : Priest
+:====
